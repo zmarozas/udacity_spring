@@ -24,7 +24,7 @@
 
 ## Until Dec 26: holiday plan
 
-Paid month ends **Dec 26**. Goal: finish the "do properly" part of course 1, then decide calmly whether to pause. About **3 to 4 hours a week**, as 45 to 60 minute sessions.
+Paid month ends **Dec 26**. Goal: finish the "do properly" part of course 1, then the pause starts. About **3 to 4 hours a week**, as 45 to 60 minute sessions.
 
 **How it fits your week**
 - Hook sessions to habits you already keep: right after a gym day, or after cooking, before the evening starts. A walk is the warm-up, not the session.
@@ -46,7 +46,7 @@ Paid month ends **Dec 26**. Goal: finish the "do properly" part of course 1, the
 ### Week 3 (Dec 21 to 26) · ~3 h, then Christmas
 - [ ] M19: Actuator, secured (one session)
 - [ ] M21: AOP logging and timing aspects (two sessions; this is the `@Transactional` proxy groundwork for course 2)
-- [ ] **By Dec 23:** pause or continue? Pause if sessions felt forced. No guilt either way.
+- [x] **Pause is set:** Dec 26, 2026 to Mar 27, 2027. If momentum is good by Dec 23, resume it in Udacity settings. No guilt either way.
 - [ ] Dec 24 to 26: off. Fully.
 
 ---
