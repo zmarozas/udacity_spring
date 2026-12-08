@@ -8,6 +8,7 @@
 
 ## Contents
 
+- [Until Dec 26: holiday plan](#until-dec-26-holiday-plan)
 - [Purpose](#purpose)
 - [Ground rules](#ground-rules)
 - [Priority by course](#priority-by-course)
@@ -18,6 +19,35 @@
 - [Checkpoints](#checkpoints)
 - [Billing](#billing)
 - [Now redundant](#now-redundant)
+
+---
+
+## Until Dec 26: holiday plan
+
+Paid month ends **Dec 26**. Goal: finish the "do properly" part of course 1, then decide calmly whether to pause. About **3 to 4 hours a week**, as 45 to 60 minute sessions.
+
+**How it fits your week**
+- Hook sessions to habits you already keep: right after a gym day, or after cooking, before the evening starts. A walk is the warm-up, not the session.
+- **Bad day? 20 minutes counts.** Read the exercise instructions, or watch one video. Then stop, guilt-free.
+- **Gaming is in the plan.** Session first, then game as much as you like. Missed a day? Just pick up the next box.
+- Skip for now: M11, M13, M15 (MVC views, forms, Thymeleaf) and M23 (SpEL).
+
+### Week 1 (Dec 8 to 13) · ~3 h
+- [x] M3: DI refactor (notification service) *(Dec 8)*
+- [ ] M5 lesson: bean lifecycle and scopes
+- [ ] M5 exercise: pool, cart, request context. Nail the prototype-in-singleton `Provider` lookup.
+- [ ] 20 min: write 3 lines in `NOTES.md` ("Changed since Spring 2004")
+
+### Week 2 (Dec 14 to 20) · ~4 h
+- [ ] M7 lesson + exercise: profiles, config precedence (bookmark service)
+- [ ] M9 lesson + exercise: validated `@ConfigurationProperties` (payment config)
+- [ ] M17 lesson + exercise: `@ControllerAdvice` + correlation IDs
+
+### Week 3 (Dec 21 to 26) · ~3 h, then Christmas
+- [ ] M19: Actuator, secured (one session)
+- [ ] M21: AOP logging and timing aspects (two sessions; this is the `@Transactional` proxy groundwork for course 2)
+- [ ] **By Dec 23:** pause or continue? Pause if sessions felt forced. No guilt either way.
+- [ ] Dec 24 to 26: off. Fully.
 
 ---
 
