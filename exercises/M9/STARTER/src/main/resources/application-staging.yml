@@ -1,0 +1,8 @@
+# LEARNER_TODO 5: Provide the staging-profile values for the payment
+# configuration, under a top-level payment key, with the same shape as the dev file:
+#   - credentials: endpoint URL and API key
+#   - retry policy: max-attempts and backoff-millis
+#   - supported currencies list
+# Staging stands in for production, so use realistic remote values that clearly differ
+# from dev: a remote https endpoint, a higher (but still valid) retry count and a real
+# backoff, and a few supported currencies.

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Create your account</title>
+    <style>
+        body { font-family: sans-serif; max-width: 480px; margin: 2rem auto; }
+        .field { margin-bottom: 1rem; }
+        label { display: block; font-weight: bold; margin-bottom: 0.25rem; }
+        input { width: 100%; padding: 0.4rem; box-sizing: border-box; }
+        .error { color: #b00020; font-size: 0.85rem; display: block; margin-top: 0.25rem; }
+    </style>
+</head>
+<body>
+<h1>Create your account</h1>
+
+<!--
+  LEARNER_TODO 7: Show a validation error under each field.
+  The form below is already bound to the "user" object, and each input is wired
+  to its field. For every one of the five fields (username, email, password,
+  confirmPassword, birthdate), add an element directly after its input that:
+    (a) shows only when that specific field has a validation error, using
+        Thymeleaf's field-error test for that field name, and
+    (b) displays the message text for that field using Thymeleaf's field-error
+        output for the same field name.
+  A ".error" CSS class is already defined above for styling the message in red.
+  The instructions show the exact Thymeleaf helpers to use. After you finish, a
+  rejected submission will show each rule's message right under the field it
+  belongs to (and the passwords-match message appears under the confirm-password
+  field, because the class-level validator attaches it there).
+-->
+<form th:action="@{/register}" th:object="${user}" method="post">
+    <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" th:field="*{username}"/>
+        <!-- LEARNER_TODO 7: add the username error element here -->
+    </div>
+    <div class="field">
+        <label for="email">Email</label>
+        <input type="text" id="email" th:field="*{email}"/>
+        <!-- LEARNER_TODO 7: add the email error element here -->
+    </div>
+    <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" th:field="*{password}"/>
+        <!-- LEARNER_TODO 7: add the password error element here -->
+    </div>
+    <div class="field">
+        <label for="confirmPassword">Confirm password</label>
+        <input type="password" id="confirmPassword" th:field="*{confirmPassword}"/>
+        <!-- LEARNER_TODO 7: add the confirmPassword error element here -->
+    </div>
+    <div class="field">
+        <label for="birthdate">Date of birth</label>
+        <input type="date" id="birthdate" th:field="*{birthdate}"/>
+        <!-- LEARNER_TODO 7: add the birthdate error element here -->
+    </div>
+    <button type="submit">Register</button>
+</form>
+</body>
+</html>

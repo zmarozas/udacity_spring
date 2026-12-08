@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Something went wrong</title>
+    <style>
+        body { font-family: sans-serif; max-width: 640px; margin: 2rem auto; color: #222; }
+        .card { border: 1px solid #e0c000; background: #fffbe6; border-radius: 0.5rem;
+                padding: 1.5rem 1.75rem; }
+        h1 { margin-top: 0; color: #b58100; }
+        .message { font-size: 1.1rem; }
+        dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1rem; margin: 1.25rem 0 0; }
+        dt { color: #666; }
+        dd { margin: 0; }
+        code { background: #f4f4f4; padding: 0.1rem 0.3rem; border-radius: 0.2rem; word-break: break-all; }
+        a { color: #06c; text-decoration: none; }
+    </style>
+</head>
+<body>
+<!--/* TODO 6 */-->
+<div class="card">
+    <h1>We could not complete your request</h1>
+    <p class="message" th:text="${message}">A friendly explanation of what went wrong.</p>
+    <dl>
+        <dt>Page</dt>
+        <dd><code th:text="${path}">uri=/products/99/buy</code></dd>
+        <dt>Reference</dt>
+        <dd><code th:text="${correlationId}">00000000-0000-0000-0000-000000000000</code></dd>
+    </dl>
+</div>
+<p>Quote the reference above if you contact support. <a th:href="@{/}">Return to the store</a>.</p>
+</body>
+</html>

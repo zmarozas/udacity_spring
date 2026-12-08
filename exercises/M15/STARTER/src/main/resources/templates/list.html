@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Products</title>
+    <style>
+        body { font-family: sans-serif; max-width: 720px; margin: 2rem auto; color: #222; }
+        .site-header { display: flex; justify-content: space-between; align-items: baseline;
+                       border-bottom: 2px solid #2b6; padding-bottom: 0.5rem; }
+        .brand { font-weight: bold; font-size: 1.2rem; }
+        .page-name { color: #666; }
+        .site-nav { margin: 1rem 0; }
+        .site-nav a { margin-right: 1rem; text-decoration: none; color: #2b6; }
+        .site-nav a.active { font-weight: bold; text-decoration: underline; }
+        .product { padding: 0.75rem 0; border-bottom: 1px solid #eee; }
+        .product .row-num { color: #999; margin-right: 0.5rem; }
+        .product a { text-decoration: none; color: #06c; font-weight: 600; }
+        .badge { background: #e23; color: #fff; font-size: 0.7rem; padding: 0.1rem 0.4rem;
+                 border-radius: 0.25rem; margin-left: 0.5rem; }
+        .price .was { text-decoration: line-through; color: #999; margin-right: 0.4rem; }
+        .site-footer { margin-top: 2rem; color: #888; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+<!--
+  LEARNER_TODO 3: Pull in the shared header, navigation, and footer fragments.
+  Replace the three inline placeholder blocks on this page (the header and nav just
+  below, and the footer near the bottom) with Thymeleaf fragment insertions that
+  bring in the fragments you named in LEARNER_TODO 1 and LEARNER_TODO 2. Pass the
+  page title to the header fragment and the active-section name to the nav fragment
+  (both are supplied to every page by the controller). Use the insertion style
+  that swaps the host element for the fragment so no leftover wrapper remains.
+-->
+<header class="site-header">
+    <span class="brand">Trailhead Outfitters</span>
+    <span class="page-name">Page</span>
+</header>
+<nav class="site-nav">
+    <a href="/products">Products</a>
+    <a href="/about">About</a>
+</nav>
+
+<h1>Our Products</h1>
+
+<!--
+  LEARNER_TODO 4: Render one row per product by iterating the collection.
+  Replace the single hard-coded placeholder row below with a row that repeats for
+  every product in the "products" model attribute, using Thymeleaf's iteration
+  attribute. Capture an iteration status value as well so you can show the row
+  number: display the running count followed by a full stop in the ".row-num"
+  span (Thymeleaf exposes a status object alongside the loop variable, with a
+  one-based count).
+-->
+<div class="product">
+    <span class="row-num">1.</span>
+    <!--
+      LEARNER_TODO 6(b): Link each product name to its detail page.
+      Make the product name a link whose target is built with Thymeleaf's
+      URL-building attribute. Point it at /products with the product's id as a
+      path segment: write the segment as a named placeholder in the path (a name
+      in curly braces) and supply its value in the attribute's parenthesized
+      binding list, reading the value from the current product. Show the
+      product's name as the link text.
+    -->
+    <a href="/products/0">Product name</a>
+    <!--
+      LEARNER_TODO 5: Show a "Sale" badge only for products on sale.
+      Make this badge appear conditionally, only when the current product is on
+      sale (the product exposes an on-sale flag). When a product is on sale, also
+      show its original price struck through (the ".was" span) next to the current
+      price; otherwise show only the current price.
+    -->
+    <span class="badge">Sale</span>
+    <span class="price">
+        <span class="was">$0</span>
+        <span>$0</span>
+    </span>
+</div>
+
+<footer class="site-footer">
+    <span>Trailhead Outfitters - gear for the long way round.</span>
+</footer>
+</body>
+</html>

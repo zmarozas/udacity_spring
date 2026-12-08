@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<body>
+<!--/* TODO 2 */-->
+<nav th:fragment="nav(active)" class="site-nav">
+    <!--/* TODO 6c */-->
+    <a th:href="@{/products}"
+       th:classappend="${active == 'products'} ? 'active'">Products</a>
+    <a th:href="@{/about}"
+       th:classappend="${active == 'about'} ? 'active'">About</a>
+</nav>
+</body>
+</html>

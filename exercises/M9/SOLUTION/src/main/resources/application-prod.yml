@@ -1,0 +1,14 @@
+# TODO 6
+payment:
+  credentials:
+    endpoint: https://api.payments.devsummit.com/v1
+    api-key: prod-key-f93b1d6e8a40
+  retry-policy:
+    max-attempts: 5
+    backoff-millis: 2000
+  supported-currencies:
+    - USD
+    - EUR
+    - GBP
+    - JPY
+    - AUD

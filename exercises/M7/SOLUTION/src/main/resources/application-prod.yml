@@ -1,0 +1,15 @@
+# TODO 4
+server:
+  port: 9090
+
+logging:
+  level:
+    root: WARN
+
+# TODO 5
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/proddb
+  jpa:
+    hibernate:
+      ddl-auto: update

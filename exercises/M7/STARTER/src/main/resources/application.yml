@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: bookmark-service
+
+# LEARNER_TODO 8: Actuator keeps most of its endpoints off the web by default.
+# Expose the ones this exercise checks (the health endpoint, the environment
+# endpoint that reports the active profile and property sources, and the info
+# endpoint) over HTTP by setting the management.endpoints.web.exposure.include
+# property here. List those endpoint ids as the value (a comma-separated list).

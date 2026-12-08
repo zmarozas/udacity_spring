@@ -1,0 +1,8 @@
+# LEARNER_TODO 6: Provide the prod-profile values for the payment
+# configuration, under a top-level payment key, with the same shape as the dev file:
+#   - credentials: endpoint URL and API key
+#   - retry policy: max-attempts and backoff-millis
+#   - supported currencies list
+# Prod is the live environment, so use production-grade values that differ from both dev
+# and staging: the production https endpoint, the highest valid retry count and the
+# longest backoff, and the fullest currency list.

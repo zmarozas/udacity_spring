@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Products</title>
+    <style>
+        body { font-family: sans-serif; max-width: 720px; margin: 2rem auto; color: #222; }
+        .site-header { display: flex; justify-content: space-between; align-items: baseline;
+                       border-bottom: 2px solid #2b6; padding-bottom: 0.5rem; }
+        .brand { font-weight: bold; font-size: 1.2rem; }
+        .page-name { color: #666; }
+        .site-nav { margin: 1rem 0; }
+        .site-nav a { margin-right: 1rem; text-decoration: none; color: #2b6; }
+        .site-nav a.active { font-weight: bold; text-decoration: underline; }
+        .product { padding: 0.75rem 0; border-bottom: 1px solid #eee; }
+        .product .row-num { color: #999; margin-right: 0.5rem; }
+        .product a { text-decoration: none; color: #06c; font-weight: 600; }
+        .badge { background: #e23; color: #fff; font-size: 0.7rem; padding: 0.1rem 0.4rem;
+                 border-radius: 0.25rem; margin-left: 0.5rem; }
+        .price .was { text-decoration: line-through; color: #999; margin-right: 0.4rem; }
+        .site-footer { margin-top: 2rem; color: #888; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+<!--/* TODO 3 */-->
+<div th:replace="~{fragments/header :: header(${pageTitle})}">header</div>
+<div th:replace="~{fragments/nav :: nav(${activeNav})}">nav</div>
+
+<h1>Our Products</h1>
+
+<!--/* TODO 4 */-->
+<div class="product" th:each="product, prodStat : ${products}">
+    <span class="row-num" th:text="${prodStat.count} + '.'">1.</span>
+    <!--/* TODO 6b */-->
+    <a th:href="@{/products/{id}(id=${product.id})}" th:text="${product.name}">Product name</a>
+    <!--/* TODO 5 */-->
+    <span class="badge" th:if="${product.onSale}">Sale</span>
+    <span class="price">
+        <span class="was" th:if="${product.onSale}" th:text="'$' + ${product.price}">$0</span>
+        <span th:text="'$' + ${product.currentPrice}">$0</span>
+    </span>
+</div>
+
+<!--/* TODO 3 */-->
+<div th:replace="~{fragments/footer :: footer}">footer</div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Product</title>
+    <style>
+        body { font-family: sans-serif; max-width: 720px; margin: 2rem auto; color: #222; }
+        .site-header { display: flex; justify-content: space-between; align-items: baseline;
+                       border-bottom: 2px solid #2b6; padding-bottom: 0.5rem; }
+        .brand { font-weight: bold; font-size: 1.2rem; }
+        .page-name { color: #666; }
+        .site-nav { margin: 1rem 0; }
+        .site-nav a { margin-right: 1rem; text-decoration: none; color: #2b6; }
+        .site-nav a.active { font-weight: bold; text-decoration: underline; }
+        .badge { background: #e23; color: #fff; font-size: 0.7rem; padding: 0.1rem 0.4rem;
+                 border-radius: 0.25rem; margin-left: 0.5rem; vertical-align: middle; }
+        .price .was { text-decoration: line-through; color: #999; margin-right: 0.4rem; }
+        .price .now { font-size: 1.4rem; font-weight: bold; }
+        .back { display: inline-block; margin-top: 1.5rem; }
+        .back a { color: #06c; text-decoration: none; margin-right: 1rem; }
+        .site-footer { margin-top: 2rem; color: #888; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+<!--
+  LEARNER_TODO 3: Pull in the shared header, navigation, and footer fragments here
+  too, exactly as on the products list page (pass the page title to the header and
+  the active-section name to the nav). Replace the three inline placeholder blocks
+  below with the matching fragment insertions.
+-->
+<header class="site-header">
+    <span class="brand">Trailhead Outfitters</span>
+    <span class="page-name">Page</span>
+</header>
+<nav class="site-nav">
+    <a href="/products">Products</a>
+    <a href="/about">About</a>
+</nav>
+
+<!--
+  LEARNER_TODO 6(a): Show the single product passed under the "product" model
+  attribute. Bind the product's name into the heading, its description into the
+  paragraph, and its prices into the ".price" block (current price in ".now"). Use
+  Thymeleaf's text attribute for each, replacing the static placeholder text below.
+-->
+<h1>
+    <span>Product name</span>
+    <!--
+      LEARNER_TODO 5: Show the "Sale" badge only when this product is on sale, and
+      likewise show the struck-through original price (the ".was" span) only when
+      it is on sale. The current price always shows.
+    -->
+    <span class="badge">Sale</span>
+</h1>
+
+<p>Product description.</p>
+
+<p class="price">
+    <span class="was">$0</span>
+    <span class="now">$0</span>
+</p>
+
+<!--
+  LEARNER_TODO 6(b): Wire the two back-links below with Thymeleaf's URL-building
+  attribute so they point at the products list (/products) and the about page
+  (/about), instead of the hand-written hrefs.
+-->
+<div class="back">
+    <a href="/products">Back to all products</a>
+    <a href="/about">About us</a>
+</div>
+
+<footer class="site-footer">
+    <span>Trailhead Outfitters - gear for the long way round.</span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Product Detail</title>
+</head>
+<body>
+<div th:if="${product == null}">
+    <h1>Product not found</h1>
+    <p>No product exists with that id.</p>
+</div>
+
+<div th:if="${product != null}">
+    <h1 th:text="${product.name}">Product name</h1>
+    <dl>
+        <dt>Id</dt>
+        <dd th:text="${product.id}">0</dd>
+        <dt>Category</dt>
+        <dd th:text="${product.category}">Category</dd>
+        <dt>Price</dt>
+        <dd th:text="${product.price}">0.00</dd>
+    </dl>
+</div>
+
+<p><a th:href="@{/products}">Back to catalog</a></p>
+</body>
+</html>

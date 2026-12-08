@@ -1,0 +1,10 @@
+# TODO 4
+payment:
+  credentials:
+    endpoint: http://localhost:8080/payments
+    api-key: dev-local-key-0001
+  retry-policy:
+    max-attempts: 1
+    backoff-millis: 0
+  supported-currencies:
+    - USD

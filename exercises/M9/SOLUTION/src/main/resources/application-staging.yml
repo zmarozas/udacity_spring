@@ -1,0 +1,12 @@
+# TODO 5
+payment:
+  credentials:
+    endpoint: https://staging.payments.devsummit.com/v1
+    api-key: staging-key-7c2f9a14
+  retry-policy:
+    max-attempts: 3
+    backoff-millis: 500
+  supported-currencies:
+    - USD
+    - EUR
+    - GBP

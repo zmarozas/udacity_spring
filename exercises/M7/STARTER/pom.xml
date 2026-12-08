@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.0.6</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.udacity.exercises</groupId>
+    <artifactId>m7-exercise</artifactId>
+    <version>1.0.0</version>
+    <name>Module 7 Exercise: A Configurable Bookmark Service</name>
+    <description>Stand up a bookmark service from Boot 4 modular starters and run it under dev and prod profiles that differ by server port, log level, and datasource.</description>
+
+    <properties>
+        <java.version>25</java.version>
+    </properties>
+
+    <dependencies>
+        <!-- The Spring Boot core starter is the scaffolding the project starts
+             with so it compiles and boots from the very first run. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+
+        <!-- LEARNER_TODO 1: This app needs four more dependencies. Add them under
+             the org.springframework.boot group, leaving the core starter above in
+             place:
+             (a) the servlet web MVC starter (Boot 4 splits the web stack by name;
+                 pick the blocking MVC starter, not the older unqualified web one),
+             (b) the actuator starter for production endpoints,
+             (c) the Data JPA starter for the persistence layer.
+             Then add (d) the H2 database driver from the com.h2database group at
+             runtime scope. Mind the Boot 4 starter names. -->
+
+        <!-- LEARNER_TODO 7: Add the Boot developer-tools dependency that gives you
+             automatic application restart and live reload while you code. Declare
+             it under the org.springframework.boot group and mark it optional so it
+             never leaks onto the classpath of anything that depends on this app. -->
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <compilerArgs>
+                        <arg>-parameters</arg>
+                    </compilerArgs>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,10 @@
+
+  LEARNER_TODO 6: Replace this placeholder banner with your own.
+  This file is printed verbatim at startup in place of the default Spring Boot
+  banner. Put any text or ASCII art you like here, and make it informative by
+  referencing Boot's startup placeholders (the exact ones to use are in
+  instructions.md): the application name, the running Boot version, and the
+  active profile with a fallback when none is set.
+
+  :: (placeholder banner -- replace me)
+

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Account created</title>
+    <style>
+        body { font-family: sans-serif; max-width: 480px; margin: 2rem auto; }
+        .success { color: #0a7d2c; font-weight: bold; }
+    </style>
+</head>
+<body>
+<h1>Account created</h1>
+<p class="success" th:if="${registeredUsername}">
+    Welcome, <span th:text="${registeredUsername}">username</span>. Your account is ready.
+</p>
+<p th:unless="${registeredUsername}">No registration in progress.</p>
+<p><a th:href="@{/register}">Register another account</a></p>
+</body>
+</html>

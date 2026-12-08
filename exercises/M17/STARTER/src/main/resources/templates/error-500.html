@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Order Store: unexpected error</title>
+    <style>
+        body { font-family: sans-serif; max-width: 640px; margin: 0; color: #fff;
+               background: #1b2330; min-height: 100vh;
+               display: flex; align-items: center; justify-content: center; }
+        .panel { text-align: center; padding: 2rem; }
+        .code { font-size: 4rem; font-weight: 800; letter-spacing: 0.1em; color: #ff6b6b; margin: 0; }
+        h1 { font-weight: 600; margin: 0.5rem 0 1rem; }
+        p { color: #b9c2d0; line-height: 1.6; }
+        .ref { margin-top: 1.5rem; font-size: 0.9rem; color: #8b97a8; }
+        .ref code { background: #2a3446; color: #e6ebf2; padding: 0.2rem 0.45rem; border-radius: 0.25rem; }
+        a { color: #6db3ff; text-decoration: none; }
+    </style>
+</head>
+<body>
+<!--
+  LEARNER_TODO 6 (continued): Show the reference id on the branded 500 page.
+  Your catch-all handler puts "correlationId" on the model. Bind it into the <code>
+  element below using Thymeleaf's text attribute, replacing the static placeholder, so a
+  user can quote the same reference that appears in your ERROR log line for this failure.
+  Note there is no message or path here on purpose: the internal error detail stays in
+  the logs, never on this page.
+-->
+<div class="panel">
+    <p class="code">500</p>
+    <h1>Something went wrong on our side</h1>
+    <p>Our team has been notified and is looking into it.<br/>Please try again in a few minutes.</p>
+    <p class="ref">Reference: <code>00000000-0000-0000-0000-000000000000</code></p>
+    <p><a th:href="@{/}">Return to the store</a></p>
+</div>
+</body>
+</html>

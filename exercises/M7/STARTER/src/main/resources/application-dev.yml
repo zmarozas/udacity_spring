@@ -1,0 +1,12 @@
+# This is the development profile. It is activated with the "dev" profile name
+# and should give a developer-friendly setup that differs from production.
+
+# LEARNER_TODO 4: Give the dev profile its own embedded-server port and a verbose
+# root logging level (a chatty level that prints far more than the default), using
+# the server.port and logging.level.root properties. The exact values to use are
+# in instructions.md; they must differ from the prod profile's values.
+
+# LEARNER_TODO 5: Point this profile at its own H2 database by setting the
+# spring.datasource.url property to a dev-specific file location, and tell the JPA
+# layer to create or update the schema on startup with spring.jpa.hibernate.ddl-auto.
+# The exact URL is in instructions.md.

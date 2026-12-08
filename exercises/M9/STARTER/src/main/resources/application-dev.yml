@@ -1,0 +1,13 @@
+# LEARNER_TODO 4: Provide the dev-profile values for the payment configuration.
+# Under a top-level payment key, supply the values that bind to PaymentServiceConfig:
+#   - credentials: an endpoint URL and an API key (at least 8 characters)
+#   - the retry policy: a max-attempts count (1 to 10) and a backoff in milliseconds (0 to 60000)
+#   - a list of supported currencies (at least one)
+# Dev is the local-laptop profile, so use developer-friendly values: a localhost http
+# endpoint, the smallest valid retry settings (a single attempt, zero backoff), and a
+# single currency. Remember relaxed binding: a field like maxAttempts is written in
+# kebab-case (max-attempts) in YAML.
+#
+# payment:
+#   credentials:
+#     ...

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Product Catalog</title>
+</head>
+<body>
+<h1>Product Catalog</h1>
+
+<p th:if="${message}" th:text="${message}" style="color: green;">Flash message goes here.</p>
+
+<form th:action="@{/products}" method="get">
+    <label for="category">Filter by category:</label>
+    <select id="category" name="category">
+        <option value="">All categories</option>
+        <option th:each="cat : ${categories}"
+                th:value="${cat}"
+                th:text="${cat}"
+                th:selected="${cat == selectedCategory}">Category</option>
+    </select>
+    <button type="submit">Filter</button>
+    <a th:href="@{/products}">Clear</a>
+</form>
+
+<p th:if="${#lists.isEmpty(products)}">No products match this filter.</p>
+
+<table th:unless="${#lists.isEmpty(products)}" border="1" cellpadding="6">
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Price</th>
+        <th>Details</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="product : ${products}">
+        <td th:text="${product.name}">Product name</td>
+        <td th:text="${product.category}">Category</td>
+        <td th:text="${product.price}">0.00</td>
+        <td><a th:href="@{/products/{id}(id=${product.id})}">View</a></td>
+    </tr>
+    </tbody>
+</table>
+
+<p><a th:href="@{/products/new}">Add a new product</a></p>
+</body>
+</html>

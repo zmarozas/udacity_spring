@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<body>
+<!--
+  LEARNER_TODO 2: Turn this navigation block into a reusable, named fragment.
+  Mark the <nav> element below as a Thymeleaf fragment that takes one parameter
+  naming the current section; you will use that parameter in LEARNER_TODO 6 to
+  highlight the current link. Look at the task list for the fragment name and the
+  parameter name to use.
+-->
+<nav class="site-nav">
+    <!--
+      LEARNER_TODO 6(c): Build the navigation links with Thymeleaf. Two things to do:
+      - Point each link at its route using Thymeleaf's URL-building attribute
+        (context-relative paths /products and /about) rather than a hand-written
+        href, so the links stay correct if the app is served from a sub-path.
+      - Highlight whichever link matches the current section: append the CSS
+        class "active" to a link only when the fragment's "active" parameter
+        equals that link's section name ("products" or "about"). The ".active"
+        style is already defined on the pages. Use Thymeleaf's class-appending
+        attribute, the one that adds to a link's existing "class" value instead
+        of overwriting it, and drive it with a single-branch conditional
+        expression (a condition followed by the class name, with no else) so
+        nothing is added when the section does not match.
+    -->
+    <a href="/products">Products</a>
+    <a href="/about">About</a>
+</nav>
+</body>
+</html>

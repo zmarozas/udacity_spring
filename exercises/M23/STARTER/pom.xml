@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.0.6</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.udacity.exercises</groupId>
+    <artifactId>m23-exercise</artifactId>
+    <version>1.0.0</version>
+    <name>Module 23 Exercise: Dynamic Behavior with SpEL</name>
+    <description>Drive a document storage service with the Spring Expression Language in three real contexts: compute a storage path by injecting and combining properties, build a cache key and a skip-large-files rule for document lookups, and enforce an owner-or-admin rule on deletes.</description>
+
+    <properties>
+        <java.version>25</java.version>
+    </properties>
+
+    <dependencies>
+        <!-- Core Boot starter: bootstraps the application context. The Spring Expression
+             Language lives in spring-expression, which arrives transitively with this
+             starter, so no extra dependency is needed for the expressions used here. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+
+        <!-- Cache abstraction. With no other provider on the classpath, Boot
+             auto-configures a simple in-memory (ConcurrentHashMap) cache manager,
+             which is enough to observe cache hits and misses. The caching annotation's
+             attributes are evaluated as SpEL. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-cache</artifactId>
+        </dependency>
+
+        <!-- Method security. Brings in spring-security-core so method-level authorization
+             works; the authorization rule is a SpEL expression with access to the
+             authentication, the principal, and the method arguments. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <compilerArgs>
+                        <arg>-parameters</arg>
+                    </compilerArgs>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

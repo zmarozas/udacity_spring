@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>About</title>
+    <style>
+        body { font-family: sans-serif; max-width: 720px; margin: 2rem auto; color: #222; }
+        .site-header { display: flex; justify-content: space-between; align-items: baseline;
+                       border-bottom: 2px solid #2b6; padding-bottom: 0.5rem; }
+        .brand { font-weight: bold; font-size: 1.2rem; }
+        .page-name { color: #666; }
+        .site-nav { margin: 1rem 0; }
+        .site-nav a { margin-right: 1rem; text-decoration: none; color: #2b6; }
+        .site-nav a.active { font-weight: bold; text-decoration: underline; }
+        .site-footer { margin-top: 2rem; color: #888; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+<!--
+  LEARNER_TODO 3: Pull in the shared header, navigation, and footer fragments here
+  as well (pass the page title to the header and the active-section name to the
+  nav). Replace the three inline placeholder blocks below with the matching
+  fragment insertions. Once done, this static page reuses the very same header,
+  navigation, and footer as the rest of the site.
+-->
+<header class="site-header">
+    <span class="brand">Trailhead Outfitters</span>
+    <span class="page-name">Page</span>
+</header>
+<nav class="site-nav">
+    <a href="/products">Products</a>
+    <a href="/about">About</a>
+</nav>
+
+<h1>About Trailhead Outfitters</h1>
+<p>
+    We have been kitting out hikers, climbers, and weekend wanderers since 2009.
+    Every product in our catalog is chosen by people who use it on real trails.
+</p>
+<p>
+    This page is static content. Once the fragments are wired, it reuses the same
+    header, navigation, and footer as the rest of the site.
+</p>
+
+<footer class="site-footer">
+    <span>Trailhead Outfitters - gear for the long way round.</span>
+</footer>
+</body>
+</html>
